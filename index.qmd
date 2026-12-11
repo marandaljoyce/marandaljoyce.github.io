@@ -35,7 +35,7 @@ format:
 Welcome!
 :::
 
-I am a PhD candidate in Political Science with a focus in political behavior. Starting in August 2027, I will be an Assistant Professor of Political Science at Indiana University. 
+I am a PhD candidate in Political Science with a focus in political behavior. Starting in August 2027, I will be an Assistant Professor in the Department of Political Science at Indiana University. 
 
 My research investigates the sources and consequences of anti-democratic political behavior. I am particularly focused on anti-democratic behavior in the context of US local politics, studying declining participation in public education and rising violence directed against local politicians.
 
